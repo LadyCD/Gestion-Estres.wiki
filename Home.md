@@ -31,4 +31,8 @@ Proyecto desarrollado como parte de la línea de Prácticas de Ingeniería de Si
 - [Diagramas UML](Diagramas-UML)
 - [Prototipo](Prototipo)
 
-### Marco Legal y
+### Marco Legal y Ético
+- [Marco Legal](Marco-Legal)
+
+### Planeación
+- [Cronograma](Cronograma)
