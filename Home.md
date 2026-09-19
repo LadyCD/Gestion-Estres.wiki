@@ -17,6 +17,17 @@ Proyecto desarrollado como parte de la línea de Prácticas de Ingeniería de Si
 
 ---
 
+## Metodología de trabajo
+
+Este proyecto se desarrolla bajo un enfoque ágil (Scrum), mapeado a las herramientas de GitHub de la siguiente forma:
+
+| Concepto Scrum | Herramienta GitHub |
+|---|---|
+| Sprint | Cronograma (ver página [Cronograma](Cronograma)) |
+| Historia de Usuario | Página de la Wiki (HU001, HU002...) |
+| Tarea / Subtarea | Issue |
+| Tablero de seguimiento | Project (Kanban) |
+
 ## Contenido de la Wiki
 
 ### Generalidades
