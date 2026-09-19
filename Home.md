@@ -20,19 +20,15 @@ Proyecto desarrollado como parte de la línea de Prácticas de Ingeniería de Si
 ## Contenido de la Wiki
 
 ### Generalidades
-- [Descripción](../../wiki/Descripcion)
+- [Descripción](Descripcion)
 
 ### Análisis
-- [Requerimientos](../../wiki/Requerimientos)
-- [Historias de Usuario](../../wiki/Historias-Usuario)
+- [Requerimientos](Requerimientos)
+- [Historias de Usuario](Historias-Usuario)
 
 ### Diseño
-- [Arquitectura](../../wiki/Arquitectura)
-- [Diagramas UML](../../wiki/Diagramas-UML)
-- [Prototipo](../../wiki/Prototipo)
+- [Arquitectura](Arquitectura)
+- [Diagramas UML](Diagramas-UML)
+- [Prototipo](Prototipo)
 
-### Marco Legal y Ético
-- [Marco Legal](../../wiki/Marco-Legal)
-
-### Planeación
-- [Cronograma](../../wiki/Cronograma)
+### Marco Legal y
