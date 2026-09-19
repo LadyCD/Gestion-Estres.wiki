@@ -20,4 +20,12 @@ Normativa colombiana que sustenta el diseño del sistema, especialmente en lo re
 
 El sistema captura señales fisiológicas (frecuencia cardíaca, HRV) a través de un wearable comercial. Es importante distinguir:
 - **Dato de salud**: la señal fisiológica en sí (frecuencia cardíaca, variabilidad) — sujeta a la Ley 1581 de 2012 como dato sensible.
-- **Dato biométrico de
+- **Dato biométrico de identificación**: no aplica en este sistema, ya que no se usa la señal para identificar o autenticar a la persona (no hay reconocimiento facial ni huella), sino solo para medir su estado fisiológico.
+
+Por lo anterior, la Circular 001 de 2025 de la Superintendencia de Industria y Comercio (SIC), relativa a datos biométricos de identificación, no aplica directamente al alcance actual del sistema.
+
+## Principios de Diseño derivados del Marco Legal
+
+- **Privacy by Design** (Cavoukian, 2009): minimización de datos recopilados, separación de capas (datos individuales vs. reportes agregados).
+- **Consentimiento informado**: obligatorio antes de vincular el wearable y comenzar el monitoreo (ver [HU001](HU001)).
+- **Anonimización en reportes organizacionales**: los datos entregados al equipo de SST/RRHH nunca deben permitir identificar a un trabajador individual (ver [HU010](HU010)).
