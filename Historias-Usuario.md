@@ -1,5 +1,18 @@
 # Historias de Usuario
 
+> **Guía rápida — Criterios INVEST**
+> Al final de cada historia hay una tabla de verificación con los criterios INVEST, usados para validar que una historia esté bien escrita antes de darla por terminada:
+> - **Completo**: tiene toda la información necesaria para entenderse sin ambigüedad.
+> - **Consistente**: no se contradice con otras historias del proyecto.
+> - **Negociable**: describe el qué, no impone el cómo — los detalles se pueden ajustar durante el desarrollo.
+> - **Valiosa**: aporta un beneficio real al usuario o a la organización.
+> - **Estimable**: el equipo puede calcular cuánto esfuerzo toma desarrollarla.
+> - **Pequeña**: es lo bastante acotada para completarse en un solo sprint.
+> - **Comprobable**: existe una forma clara de verificar si quedó bien implementada (criterios de aceptación).
+>
+> Para llenarla: en **Comentario** anota una observación breve de por qué cumple o no el criterio; en **Realizado por** pon quién hizo la revisión; en **Solucionado** marca Sí/No según si el punto quedó resuelto.
+
+
 | Código | Nombre | PU | Prioridad | Responsable |
 |---|---|---|---|---|
 | [HU001](HU001) | Registro de usuario | M | Alta | Lady |
