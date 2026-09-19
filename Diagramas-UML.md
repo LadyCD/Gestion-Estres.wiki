@@ -8,8 +8,7 @@ Esta página reúne los diagramas UML del diseño del sistema, correspondientes 
 |---|---|
 | **Actores** | |
 | **Descripción general** | |
-| **Diagrama** | 
-<img width="640" height="479" alt="images" src="https://github.com/user-attachments/assets/69de8f65-4438-43ab-9fb2-d6f04b702bda" />
+| **Diagrama** | <img width="640" height="479" alt="images" src="https://github.com/user-attachments/assets/69de8f65-4438-43ab-9fb2-d6f04b702bda" />
  |
 
 ---
