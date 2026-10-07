@@ -34,3 +34,5 @@
 | [HU017](HU017) | Tiempo de respuesta de alertas | M | Alta | Fabián |
 | [HU018](HU018) | Interoperabilidad con RRHH | S | Baja | Fabián |
 | [HU019](HU019) | Soporte técnico | S | Baja | Fabián |
+| [HU020](HU020) | Inicio de sesión y roles | M | Alta | Lady |
+| [HU021](HU021) | Cuestionario de autorreporte | M | Alta | Lady |
