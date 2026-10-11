@@ -13,7 +13,7 @@
 | RF07 | Personalización de Sugerencias: debe permitir personalizar las recomendaciones de manejo del estrés. |
 | RF08 | Compatibilidad con Dispositivos Móviles: la app debe ser compatible con varios dispositivos y sistemas operativos. |
 | RF09 | Registro de Actividades: debe registrar actividades laborales y sociales para contextualizar los datos de estrés. |
-| RF10 | Reportes de Desempeño: debe proporcionar reportes individuales y agregados sobre niveles de estrés en la organización. |
+| RF10 | Reportes Agregados: debe proporcionar reportes agregados y anónimos sobre los niveles de estrés en la organización; los resultados individuales solo son visibles para el propio trabajador. |
 | RF11 | Inicio de Sesión y Control de Acceso por Roles: el sistema debe autenticar a los usuarios y restringir sus funciones y datos según el rol asignado (trabajador o SST/Talento Humano). |
 | RF12 | Cuestionario de Autorreporte: el sistema debe presentar al usuario un chequeo breve diario y una escala completa mensual, esta última basada en un instrumento validado de estrés percibido, y combinar sus respuestas con las señales fisiológicas del wearable para estimar el nivel de estrés. |
 
