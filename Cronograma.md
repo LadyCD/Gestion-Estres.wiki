@@ -21,7 +21,7 @@ Cronograma de trabajo para Práctica de Ingeniería III, organizado por sprints.
 | Diseñar arquitectura de tres capas (app / integración wearable / panel empresarial) — diagrama de componentes y casos de uso | 18 | 2 | 60% |
 | Diseñar modelo de datos y base de datos (MySQL) — diagrama de clases | 18 | 1 | 75% |
 | Diseñar UX/UI: wireframes del cuestionario y dashboard de señales | 29 | 1 | 100% |
-| Actualizar diagrama de flujo del sistema (diagrama de actividades o secuencia) | 29 | 1 | 60% |
+| Actualizar diagrama de flujo del sistema (diagrama de actividades o secuencia) | 29 | 1 | 100% |
 | Evaluar opciones de integración con wearable (por definir, ej. Health Connect) | 32 | 2 | 0% |
 | Reunión de seguimiento con docente | 32 | 1 | 50% |
 
