@@ -33,11 +33,21 @@ Esta página reúne los diagramas UML del diseño del sistema, correspondientes 
 
 ---
 
-## Diagrama de Actividades / Secuencia
+## Diagrama de Secuencia
 
 | Campo | Detalle |
 |---|---|
 | **Flujo representado** | |
+| **Descripción general** | |
+| **Diagrama** | |
+
+---
+
+## Diagrama de Despliegue
+
+| Campo | Detalle |
+|---|---|
+| **Nodos principales** | |
 | **Descripción general** | |
 | **Diagrama** | |
 
