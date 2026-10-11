@@ -30,7 +30,7 @@ Cronograma de trabajo para Práctica de Ingeniería III (semestre 2026-2), con f
 
 | Actividad | Inicio | Fin | Duración (días) | % Completado |
 |---|---|---|---|---|
-| Configurar entorno de desarrollo: esqueleto backend Spring Boot + MySQL | 17/10/2026 | 18/10/2026 | 2 | 0% |
+| Configurar entorno: esqueleto backend Spring Boot + MySQL y app Android (Java) | 17/10/2026 | 18/10/2026 | 2 | 0% |
 | Desarrollar registro e inicio de sesión con roles (HU001, HU020) | 19/10/2026 | 22/10/2026 | 4 | 0% |
 | Desarrollar módulo de cuestionario de autorreporte (HU021) | 20/10/2026 | 25/10/2026 | 6 | 1% |
 | Construir integración con Health Connect con datos de prueba (HU002) | 26/10/2026 | 30/10/2026 | 5 | 0% |
