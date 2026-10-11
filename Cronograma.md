@@ -19,9 +19,9 @@ Cronograma de trabajo para Práctica de Ingeniería III (semestre 2026-2), con f
 | Definir requerimientos funcionales y no funcionales de la app + wearable | 24/08/2026 | 04/09/2026 | 12 | 100% |
 | Generar historias de usuario en la wiki (HU001–HU021) con mockups | 31/08/2026 | 16/10/2026 | 47 | 60% |
 | Reunión de seguimiento con docente (fecha institucional) | 10/09/2026 | 10/09/2026 | 1 | 50% |
-| Diseñar arquitectura de tres capas (diagramas de componentes, casos de uso y despliegue) | 07/09/2026 | 18/10/2026 | 42 | 60% |
-| Diseñar modelo de datos y base de datos MySQL (diagrama de clases) | 14/09/2026 | 18/10/2026 | 35 | 75% |
-| Diseñar diagrama de secuencia (detección de estrés y alertas) | 12/10/2026 | 18/10/2026 | 7 | 0% |
+| Diseñar arquitectura de tres capas (diagramas de componentes, casos de uso y despliegue) | 07/09/2026 | 16/10/2026 | 40 | 60% |
+| Diseñar modelo de datos y base de datos MySQL (diagrama de clases) | 14/09/2026 | 16/10/2026 | 33 | 75% |
+| Diseñar diagrama de secuencia (detección de estrés y alertas) | 12/10/2026 | 16/10/2026 | 5 | 0% |
 | Diseñar UX/UI: wireframes del cuestionario y dashboard de señales | 21/09/2026 | 27/09/2026 | 7 | 100% |
 | Actualizar diagrama de flujo del sistema (diagrama de actividades) | 28/09/2026 | 11/10/2026 | 14 | 100% |
 | Evaluar opciones de integración con wearable (definido: Health Connect, Android) | 28/09/2026 | 11/10/2026 | 14 | 100% |
