@@ -33,7 +33,7 @@ Este proyecto se desarrolla bajo un enfoque ágil (Scrum), mapeado a las herrami
 ### Estructura del repositorio
 
 ```
-Gestion-Estres-Backend/
+Gestion-Estres/
 ├── src/          ← backend Spring Boot (IntelliJ)
 ├── pom.xml
 └── app-movil/    ← app Android en Java (Android Studio)
