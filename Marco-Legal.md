@@ -16,6 +16,12 @@ Normativa colombiana que sustenta el diseño del sistema, especialmente en lo re
 
 **Decreto 2566 de 2009** — Describe patologías causadas por estrés en el trabajo (sobrecarga cuantitativa, trabajo repetitivo, entre otras), reconociéndolas como enfermedades laborales.
 
+**Decreto 1072 de 2015** (Presidencia de la República) — Integra la Resolución 2646 de 2008 dentro del Sistema de Gestión de Seguridad y Salud en el Trabajo (SG-SST).
+
+**Ley 1010 de 2006** — Regula el acoso laboral, variable relevante para contextualizar el ambiente de trabajo dentro de la herramienta.
+
+**Resolución 2764 de 2022** (Ministerio del Trabajo) — Adopta la batería de instrumentos para la evaluación de factores de riesgo psicosocial. La herramienta se posiciona como un **complemento** de monitoreo continuo a esta batería oficial, y no como su reemplazo.
+
 ## Consideraciones sobre Datos Biométricos
 
 El sistema captura señales fisiológicas (frecuencia cardíaca, HRV) a través de un wearable comercial. Es importante distinguir:
@@ -23,6 +29,14 @@ El sistema captura señales fisiológicas (frecuencia cardíaca, HRV) a través 
 - **Dato biométrico de identificación**: no aplica en este sistema, ya que no se usa la señal para identificar o autenticar a la persona (no hay reconocimiento facial ni huella), sino solo para medir su estado fisiológico.
 
 Por lo anterior, la Circular 001 de 2025 de la Superintendencia de Industria y Comercio (SIC), relativa a datos biométricos de identificación, no aplica directamente al alcance actual del sistema.
+
+## Relación Laboral y Uso de la Información
+
+El uso de un wearable para monitorear señales fisiológicas del trabajador puede interpretarse como una forma de vigilancia si es impuesto por el empleador. Por ello la herramienta se enmarca como de **uso voluntario** del empleado, dentro de los límites que el Código Sustantivo del Trabajo impone al poder de control del empleador, con reportes organizacionales agregados y anónimos, no individualizados, para el equipo de SST/RRHH.
+
+## Ética en la Investigación
+
+**Resolución 8430 de 1993** (Ministerio de Salud) — Establece las normas científicas, técnicas y administrativas para la investigación en salud. Aplica como marco ético para cualquier fase del proyecto que involucre la recolección de datos de personas reales (piloto controlado), exigiendo consentimiento informado, protección de la dignidad de los participantes y aprobación institucional cuando corresponda.
 
 ## Principios de Diseño derivados del Marco Legal
 
