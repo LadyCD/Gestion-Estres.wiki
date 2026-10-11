@@ -29,7 +29,7 @@ Cronograma de trabajo para Práctica de Ingeniería III, organizado por sprints.
 
 | Actividad | Inicio (día) | Duración (días) | % Completado |
 |---|---|---|---|
-| Configurar entorno de desarrollo (Flutter/React Native + FastAPI) | 6 | 1 | 0% |
+| Configurar entorno de desarrollo (backend Spring Boot + MySQL) | 6 | 1 | 0% |
 | Desarrollar módulo de cuestionario (frontend + backend) | 6 | 3 | 1% |
 | Construir prototipo de integración con la API del wearable | 7 | 3 | 80% |
 | Integrar señales del wearable + cuestionario con backend | 9 | 2 | 0% |
