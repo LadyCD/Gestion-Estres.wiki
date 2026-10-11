@@ -4,7 +4,7 @@ El estrés laboral afecta la salud mental y el bienestar de los trabajadores, ge
 
 Este proyecto propone el diseño de una herramienta tecnológica que integra:
 
-- Un **dispositivo wearable comercial** (vía API/SDK, ej. Health Connect) para capturar señales fisiológicas (frecuencia cardíaca, HRV)
+- Un **dispositivo wearable comercial** (integrado mediante **Health Connect** en Android) para capturar señales fisiológicas (frecuencia cardíaca, HRV)
 - Una **aplicación móvil** con cuestionario de autorreporte, que complementa la señal fisiológica
 - Un **panel organizacional** con reportes agregados y anónimos para el equipo de SST/RRHH
 
