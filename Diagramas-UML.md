@@ -6,9 +6,9 @@ Esta página reúne los diagramas UML del diseño del sistema, correspondientes 
 
 | Campo | Detalle |
 |---|---|
-| **Actores** |Empleados y RRHH |
+| **Actores** |Empleados, Health Connect y RRHH |
 | **Descripción general** |Este modelo ilustra las interacciones de los distintos actores con la solución tecnológica. El colaborador realiza el registro inicial previa aceptación de la autorización para el tratamiento de datos personales y sensibles, efectúa el ingreso a la plataforma, sincroniza su dispositivo wearable, diligencia las evaluaciones de autorreporte, monitorea su estado de estrés, recibe notificaciones preventivas con recomendaciones, examina sus tendencias históricas, documenta eventos cotidianos y adapta las sugerencias. Asimismo, la plataforma Health Connect opera como un componente externo encargado de suministrar las variables fisiológicas, en tanto que el área de Seguridad y Salud en el Trabajo o Gestión Humana dispone únicamente de información consolidada y despersonalizada. La generación de notificaciones se define como una derivación del proceso de monitoreo que se activa exclusivamente ante mediciones elevadas, mientras que la vista analítica organizacional se delimita condicionalmente por encontrarse fuera del alcance contemplado para la entrega inicial del prototipo. |
-| **Diagrama** | <img width="2720" height="2880" alt="casos_de_uso_sistema_estres_v2" src="https://github.com/user-attachments/assets/e01f49d3-d5a0-4975-aaad-0a7d70418047" /> |
+| **Diagrama** | <img width="540" height="600" alt="casos_de_uso_sistema_estres_v2" src="https://github.com/user-attachments/assets/e01f49d3-d5a0-4975-aaad-0a7d70418047" /> |
 ---
 
 ## Diagrama de Clases
@@ -25,9 +25,11 @@ Esta página reúne los diagramas UML del diseño del sistema, correspondientes 
 
 | Campo | Detalle |
 |---|---|
-| **Componentes principales** | |
-| **Descripción general** | |
-| **Diagrama** | |
+| **Componentes principales** |  **Capa de presentación**: app móvil Android (Java) con cuestionario y dashboard, y panel web de SST/TH (fuera del prototipo del 40 %).<br>**Capa de integración de datos**: wearable (Wear OS), Health Connect (SDK de Android) y servicio de sincronización (lectura cada 15 minutos o más).<br>**Capa de gestión organizacional (backend Spring Boot)**: API REST con autenticación y control de roles, servicios de detección, alertas y reportes agregados, y base de datos MySQL.|
+| **Descripción general** | Muestra la arquitectura del sistema en tres capas con responsabilidades independientes. La capa de presentación contiene la app móvil Android y el panel web para SST, este último fuera del alcance del prototipo. La capa de integración de datos toma las señales fisiológicas del wearable a través de Health Connect y las entrega a la app mediante un servicio de sincronización. La capa de gestión organizacional es el backend, cuya API REST controla la autenticación y los roles, y expone los servicios de detección, alertas y reportes sobre una base de datos MySQL que guarda únicamente el indicador de estrés derivado.|
+| **Diagrama** |<img width="540" height="600" alt="componentes_arquitectura_tres_capas" src="https://github.com/user-attachments/assets/580ca044-fe4d-4439-b734-b594a6c5bca9" /> |
+
+
 
 ---
 
@@ -35,19 +37,21 @@ Esta página reúne los diagramas UML del diseño del sistema, correspondientes 
 
 | Campo | Detalle |
 |---|---|
-| **Flujo representado** | |
-| **Descripción general** | |
-| **Diagrama** | |
+| **Flujo representado** |Sincronización de señales fisiológicas, detección del nivel de estrés y generación de alerta preventiva. |
+| **Descripción general** | Describe el flujo principal del sistema en el tiempo. Cada cierto intervalo, el wearable deja sus datos de frecuencia cardíaca y HRV en Health Connect, la app los lee y los envía al backend, que calcula el nivel de estrés, guarda únicamente ese nivel y descarta la señal cruda. Si el nivel es alto, el backend registra la alerta y la envía a la app, que notifica al trabajador con un consejo preventivo. Luego el trabajador valora la alerta y esa respuesta se devuelve al backend para quedar registrada.|
+| **Diagrama** |<img width="540" height="600" alt="secuencia_sincronizacion_deteccion_alerta_v2" src="https://github.com/user-attachments/assets/83e77ec4-294b-46af-9a41-2b95e49b4584" /> |
 
 ---
 
 ## Diagrama de Despliegue
 
+
+
 | Campo | Detalle |
 |---|---|
-| **Nodos principales** | |
-| **Descripción general** | |
-| **Diagrama** | |
+| **Nodos principales** |**Wearable** (dispositivo): Wear OS, sensor de frecuencia cardíaca y HRV.<br>**Smartphone Android** (dispositivo): app móvil en Java y Health Connect.<br>**Servidor** (entorno de ejecución): Spring Boot con API REST y los servicios de detección, alertas y reportes agregados.<br>**MySQL** (base de datos): almacena solo el indicador de estrés derivado.<br>**Navegador web** (dispositivo): panel de SST / Talento Humano, fuera del prototipo del 40 %. |
+| **Descripción general** | Indica dónde se ejecuta cada parte del sistema. El wearable (Wear OS) se conecta por Bluetooth de baja energía al smartphone Android, que ejecuta la app en Java y Health Connect. El teléfono se comunica por HTTPS con el servidor Spring Boot, que a su vez usa MySQL por JDBC. El navegador con el panel de SST se conectaría al mismo servidor por HTTPS, y la nota del diagrama recuerda que la señal cruda no se almacena, en cumplimiento de la privacidad desde el diseño. |
+| **Diagrama** | <img width="540" height="360" alt="despliegue_sistema_estres_v2" src="https://github.com/user-attachments/assets/737c2e29-c0bc-4b25-94c0-706329aee255" />|
 
 ---
 
