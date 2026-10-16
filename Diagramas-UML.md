@@ -15,11 +15,12 @@ Esta página reúne los diagramas UML del diseño del sistema, correspondientes 
 
 | Campo | Detalle |
 |---|---|
-| **Entidades principales** | |
-| **Descripción general** | |
-| **Diagrama** | |
+| **Entidades principales** |**Usuario**: datos personales y laborales, y rol (trabajador o SST/TH).<br>**Consentimiento**: autorización para el tratamiento de datos (Ley 1581 de 2012).<br>**DispositivoVinculado**: wearable conectado mediante Health Connect.<br>**SenalFisiologica**: frecuencia cardíaca y HRV, solo en memoria.<br>**Cuestionario**: chequeo diario y escala mensual de autorreporte.<br>**LineaBase**: valores de referencia individuales de cada usuario.<br>**Deteccion**: nivel de estrés (bajo, moderado o alto) y su desviación respecto a la línea base.<br>**Alerta**: aviso preventivo con sugerencia y valoración del usuario.<br>**PreferenciaSugerencia**: personalización de las sugerencias.<br>**Actividad**: eventos laborales y sociales que contextualizan el estrés.<br>**ReporteAgregado**: resumen anónimo por área y periodo. |
+| **Descripción general** | Representa las entidades del sistema y la forma en que se relacionan. El usuario es el centro del modelo: otorga consentimientos, vincula un dispositivo, responde cuestionarios, registra actividades, personaliza sus sugerencias y genera detecciones. Cada detección combina la señal fisiológica, el cuestionario y la línea base individual para clasificar el nivel de estrés y, cuando este es alto, dispara una alerta. La señal fisiológica es una clase transitoria que solo existe en memoria y se descarta tras el cálculo, en aplicación del principio de minimización de datos. El reporte agregado resume las detecciones por área y periodo sin identificar a ningún trabajador.|
+| **Diagrama** |[diagrama_clases_sistema_estres.html](https://github.com/user-attachments/files/33582350/diagrama_clases_sistema_estres.html) |
 
 ---
+
 
 ## Diagrama de Componentes
 
