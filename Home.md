@@ -1,4 +1,4 @@
-# Herramienta tecnológica para medir y prevenir el estrés laboral en las empresas
+# Gestión del nivel de estrés laboral
 
 Aplicación que integra un dispositivo wearable comercial con una app móvil de autorreporte, orientada a identificar patrones e indicadores asociados a niveles elevados de estrés laboral, generando alertas preventivas para el usuario y reportes agregados y anónimos para el equipo de SST/RRHH de la organización.
 
