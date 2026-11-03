@@ -28,17 +28,19 @@
 | [HU005](HU005) | Análisis de patrones y tendencias | S | Media | Lady | Fabián | Pendiente |
 | [HU006](HU006) | Interfaz de usuario intuitiva | S | Media | Lady | Fabián | Pendiente |
 | [HU007](HU007) | Personalizar sugerencias | S | Media | Lady | Fabián | Pendiente |
-| [HU008](HU008) | Compatibilidad multiplataforma | S | Baja | Lady | Sandra | Pendiente |
-| [HU009](HU009) | Registro de actividades | S | Media | Lady | Sandra | Pendiente |
-| [HU010](HU010) | Reporte agregado organizacional | M | Alta | Lady | Sandra | Pendiente |
-| [HU011](HU011) | Precisión de las mediciones | M | Alta | Fabián | Sandra | Pendiente |
-| [HU012](HU012) | Seguridad y privacidad de datos | M | Alta | Fabián | Sandra | Pendiente |
-| [HU013](HU013) | Eficiencia energética del wearable/app | S | Media | Fabián | Lady | Pendiente |
-| [HU014](HU014) | Usabilidad para usuarios no técnicos | S | Media | Fabián | Lady | Pendiente |
-| [HU015](HU015) | Estabilidad del sistema | M | Alta | Fabián | Lady | Pendiente |
-| [HU016](HU016) | Escalabilidad ante crecimiento de usuarios | S | Media | Fabián | Lady | Pendiente |
-| [HU017](HU017) | Tiempo de respuesta de alertas | M | Alta | Fabián | Lady | Pendiente |
-| [HU018](HU018) | Interoperabilidad con RRHH | S | Baja | Fabián | Lady | Pendiente |
-| [HU019](HU019) | Soporte técnico | S | Baja | Fabián | Lady | Pendiente |
-| [HU020](HU020) | Inicio de sesión y roles | M | Alta | Lady | Sandra | Pendiente |
-| [HU021](HU021) | Cuestionario de autorreporte | M | Alta | Lady | Sandra | Pendiente |
+| [HU008](HU008) | Compatibilidad multiplataforma | S | Baja | Lady | Sandra | Requiere reescritura |
+| [HU009](HU009) | Registro de actividades | S | Media | Lady | Sandra | Aprobada con ajustes (pendiente ajuste en la BD) |
+| [HU010](HU010) | Reporte agregado organizacional | M | Alta | Lady | Sandra | Requiere reescritura |
+| [HU011](HU011) | Precisión de las mediciones | M | Alta | Fabián | Sandra | Requiere reescritura |
+| [HU012](HU012) | Seguridad y privacidad de datos | M | Alta | Fabián | Sandra | Requiere reescritura |
+| [HU013](HU013) | Eficiencia energética del wearable/app | S | Media | Fabián | Lady | Aprobada con ajustes |
+| [HU014](HU014) | Usabilidad para usuarios no técnicos | S | Media | Fabián | Lady | Aprobada con ajustes |
+| [HU015](HU015) | Estabilidad del sistema | M | Alta | Fabián | Lady | Requiere reescritura |
+| [HU016](HU016) | Escalabilidad ante crecimiento de usuarios | S | Media | Fabián | Lady | Requiere reescritura |
+| [HU017](HU017) | Tiempo de respuesta de alertas | M | Alta | Fabián | Lady | Aprobada con ajustes |
+| [HU018](HU018) | Interoperabilidad con RRHH | S | Baja | Fabián | Lady | Requiere reescritura |
+| [HU019](HU019) | Soporte técnico | S | Baja | Fabián | Lady | Requiere reescritura |
+| [HU020](HU020) | Inicio de sesión y roles | M | Alta | Lady | Sandra | Aprobada con ajustes (ajustes aplicados) |
+| [HU021](HU021) | Chequeo breve diario de autorreporte | M | Alta | Lady | Sandra | Requiere reescritura (dividida en HU021–HU023) |
+| [HU022](HU022) | Escala mensual de estrés percibido (PSS-10) | S | Alta | Lady | Sandra | Pendiente |
+| [HU023](HU023) | Programación de las solicitudes de autorreporte | S | Media | Lady | Sandra | Pendiente |
