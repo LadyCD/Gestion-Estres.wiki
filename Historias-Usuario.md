@@ -28,9 +28,9 @@
 | [HU005](HU005) | Análisis de patrones y tendencias | S | Media | Lady | Fabián | Pendiente |
 | [HU006](HU006) | Interfaz de usuario intuitiva | S | Media | Lady | Fabián | Pendiente |
 | [HU007](HU007) | Personalizar sugerencias | S | Media | Lady | Fabián | Pendiente |
-| [HU008](HU008) | Compatibilidad multiplataforma | S | Baja | Lady | Sandra | Requiere reescritura |
+| [HU008](HU008) | Compatibilidad con dispositivos Android | S | Baja | Lady | Sandra | Requiere reescritura (reescrita) |
 | [HU009](HU009) | Registro de actividades | S | Media | Lady | Sandra | Aprobada con ajustes (pendiente ajuste en la BD) |
-| [HU010](HU010) | Reporte agregado organizacional | M | Alta | Lady | Sandra | Requiere reescritura |
+| [HU010](HU010) | Reporte agregado por área y periodo | M | Alta | Lady | Sandra | Requiere reescritura (dividida en HU010 y HU024) |
 | [HU011](HU011) | Precisión de las mediciones | M | Alta | Fabián | Sandra | Requiere reescritura |
 | [HU012](HU012) | Seguridad y privacidad de datos | M | Alta | Fabián | Sandra | Requiere reescritura |
 | [HU013](HU013) | Eficiencia energética del wearable/app | S | Media | Fabián | Lady | Aprobada con ajustes |
@@ -44,3 +44,4 @@
 | [HU021](HU021) | Chequeo breve diario de autorreporte | M | Alta | Lady | Sandra | Requiere reescritura (dividida en HU021–HU023) |
 | [HU022](HU022) | Escala mensual de estrés percibido (PSS-10) | S | Alta | Lady | Sandra | Pendiente |
 | [HU023](HU023) | Programación de las solicitudes de autorreporte | S | Media | Lady | Sandra | Pendiente |
+| [HU024](HU024) | Filtros y comparación de periodos del reporte agregado | S | Media | Lady | Sandra | Pendiente |
