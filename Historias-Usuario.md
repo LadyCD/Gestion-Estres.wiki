@@ -42,8 +42,8 @@
 | [HU019](HU019) | Soporte técnico | S | Baja | Fabián | Lady | Requiere reescritura |
 | [HU020](HU020) | Inicio de sesión y roles | M | Alta | Lady | Sandra | Aprobada con ajustes (ajustes aplicados) |
 | [HU021](HU021) | Chequeo breve diario de autorreporte | M | Alta | Lady | Sandra | Requiere reescritura (dividida en HU021–HU023) |
-| [HU022](HU022) | Escala mensual de estrés percibido (PSS-10) | S | Alta | Lady | Sandra | Pendiente |
-| [HU023](HU023) | Programación de las solicitudes de autorreporte | S | Media | Lady | Sandra | Pendiente |
-| [HU024](HU024) | Filtros y comparación de periodos del reporte agregado | S | Media | Lady | Sandra | Pendiente |
+| [HU022](HU022) | Escala mensual de estrés percibido (PSS-10) | S | Alta | Lady | Sandra | Aprobada con ajustes |
+| [HU023](HU023) | Programación de las solicitudes de autorreporte | S | Media | Lady | Sandra | Aprobada con ajustes |
+| [HU024](HU024) | Filtros y comparación de periodos del reporte agregado | S | Media | Lady | Sandra | Aprobada con ajustes |
 | [HU025](HU025) | Línea base individual | M | Alta | Lady | Fabián | Pendiente |
 | [HU026](HU026) | Sincronización periódica de señales fisiológicas | M | Alta | Lady | Fabián | Pendiente |
