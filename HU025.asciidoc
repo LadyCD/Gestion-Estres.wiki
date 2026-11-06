@@ -1,0 +1,31 @@
+| Identificador | HU025 |
+|---|---|
+| **Nombre** | Línea base individual |
+| **Descripción** | Como usuario registrado quiero que el sistema aprenda mis valores habituales de frecuencia cardíaca y HRV, para que mi nivel de estrés se compare con mi propio estado normal y no con un valor igual para todos. |
+| **Dependencias** | Recibe las ventanas de 15 minutos de HU026. Se prueba con ventanas simuladas, sin esperar la aplicación móvil. |
+| **Criterios de aceptación** | * La línea base se construye con las ventanas de 15 minutos (promedio de FC y de HRV) que llegan desde HU026. |
+| | * Un día cuenta como válido cuando acumula al menos 16 ventanas con FC (4 horas de datos). |
+| | * La línea base queda lista al completar 5 días válidos. A partir de ese momento se fijan, para FC y para HRV por separado, el promedio y la desviación estándar. |
+| | * Para no acumular la señal, los estadísticos se actualizan de forma incremental con cada ventana (algoritmo de Welford). En la línea base solo quedan el número de ventanas, el promedio y la suma de cuadrados de cada variable, los días válidos y el estado. |
+| | * Si el wearable no entrega HRV, la línea base se calcula solo con FC y queda registrado que no hay HRV. |
+| | * Mientras la línea base no esté lista, la aplicación muestra «Calculando tu línea base: día X de 5 días válidos», y HU003 clasifica solo con el chequeo diario (medición parcial). |
+| | * El usuario solo ve su propio progreso; la línea base nunca se incluye en reportes de la organización. |
+| | * En el prototipo la línea base no se recalcula una vez lista; el recálculo periódico (por ejemplo, cada 28 días) queda como trabajo futuro. |
+| | * **Caso de prueba:** con 5 días de 16 ventanas cada uno con FC de 66 y 78 lpm alternadas y HRV de 35 y 55 ms alternadas, la línea base queda lista con FC 72 ± 6,0 lpm y HRV 45 ± 10,1 ms (desviación estándar muestral redondeada a un decimal). Con 4 días válidos el estado sigue siendo «En cálculo». |
+| **Mockups** | |
+| **Autor** | Lady Carolina Duque Delgado |
+
+### Validación INVEST
+
+**Revisor(a):** Fabián Daniel Hernández Prieto (@fhernandez-dev) · **Fecha de revisión:** dd/mm/aaaa · **Resultado:** Pendiente
+
+| Criterio | ¿Cumple? | Justificación | Acción correctiva | Solucionado |
+|---|---|---|---|---|
+| **I** — Independiente | Sí / No | | | Sí / No / N. A. |
+| **N** — Negociable | Sí / No | | | Sí / No / N. A. |
+| **V** — Valiosa | Sí / No | | | Sí / No / N. A. |
+| **E** — Estimable | Sí / No | | | Sí / No / N. A. |
+| **S** — Pequeña | Sí / No | | | Sí / No / N. A. |
+| **T** — Comprobable | Sí / No | | | Sí / No / N. A. |
+
+*Relacionada: RF03*
