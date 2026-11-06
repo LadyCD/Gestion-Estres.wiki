@@ -55,4 +55,4 @@ Cronograma de trabajo para Práctica de Ingeniería III (semestre 2026-2), con f
 
 - **16 de octubre de 2026:** documento y wiki cerrados hasta el diseño del sistema (historias de usuario, diagramas UML y mockups).
 - **6 de noviembre de 2026:** entrega interna — documento + prototipo funcional 40 % + póster científico.
-- **Alcance del prototipo 40 %:** registro e inicio de sesión (HU001, HU020), cuestionario de autorreporte (HU021), vinculación con Health Connect (HU002) y detección básica de estrés (HU003).
+- **Alcance del prototipo 40 %:** registro e inicio de sesión (HU001, HU020), cuestionario de autorreporte (HU021), vinculación con Health Connect (HU002), sincronización periódica de señales (HU026), línea base individual (HU025) y clasificación del nivel de estrés (HU003).
