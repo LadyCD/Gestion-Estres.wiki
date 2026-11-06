@@ -21,9 +21,9 @@
 
 | Código | Nombre | PU | Prioridad | Responsable | Revisor INVEST | Estado INVEST |
 |---|---|---|---|---|---|---|
-| [HU001](HU001) | Registro de usuario | M | Alta | Lady | Fabián | Pendiente |
-| [HU002](HU002) | Vincular wearable | M | Alta | Lady | Fabián | Pendiente |
-| [HU003](HU003) | Detección de estrés | M | Alta | Lady | Fabián | Pendiente |
+| [HU001](HU001) | Registro de usuario | M | Alta | Lady | Fabián | Pendiente (ajustes aplicados por la autora) |
+| [HU002](HU002) | Vincular wearable | M | Alta | Lady | Fabián | Pendiente (ajustes aplicados por la autora) |
+| [HU003](HU003) | Clasificación del nivel de estrés | M | Alta | Lady | Fabián | Pendiente (ajustes aplicados; dividida en HU003 y HU025) |
 | [HU004](HU004) | Generación de alertas | M | Alta | Lady | Fabián | Pendiente |
 | [HU005](HU005) | Análisis de patrones y tendencias | S | Media | Lady | Fabián | Pendiente |
 | [HU006](HU006) | Interfaz de usuario intuitiva | S | Media | Lady | Fabián | Pendiente |
@@ -45,3 +45,5 @@
 | [HU022](HU022) | Escala mensual de estrés percibido (PSS-10) | S | Alta | Lady | Sandra | Pendiente |
 | [HU023](HU023) | Programación de las solicitudes de autorreporte | S | Media | Lady | Sandra | Pendiente |
 | [HU024](HU024) | Filtros y comparación de periodos del reporte agregado | S | Media | Lady | Sandra | Pendiente |
+| [HU025](HU025) | Línea base individual | M | Alta | Lady | Fabián | Pendiente |
+| [HU026](HU026) | Sincronización periódica de señales fisiológicas | M | Alta | Lady | Fabián | Pendiente |
