@@ -1,0 +1,31 @@
+| Identificador | HU026 |
+|---|---|
+| **Nombre** | Sincronización periódica de señales fisiológicas |
+| **Descripción** | Como usuario con un wearable vinculado quiero que mis señales se envíen solas al sistema durante la jornada, para que mi nivel de estrés esté actualizado sin que tenga que abrir la aplicación. |
+| **Dependencias** | Requiere un dispositivo vinculado (HU002) y una sesión válida (HU020). |
+| **Criterios de aceptación** | * Mientras el dispositivo esté Vinculado, la aplicación lee de Health Connect, cada 15 minutos y también en segundo plano, los datos de FC y HRV del periodo transcurrido. |
+| | * Por cada periodo se envía al servidor una ventana con: inicio y fin, FC promedio, HRV promedio (o vacío si no hay) y número de lecturas. No se envían las lecturas individuales. |
+| | * Si no hay lecturas en el periodo, no se envía ventana para ese periodo. |
+| | * Si no hay conexión, las ventanas pendientes se guardan en el teléfono y se envían en orden al recuperar la conexión, sin duplicarse: el servidor rechaza una ventana con el mismo inicio para el mismo usuario. |
+| | * Las ventanas se conservan en el servidor solo el tiempo necesario para la clasificación horaria (HU003) y la línea base (HU025), y se eliminan automáticamente a las 24 horas. |
+| | * Con cada envío exitoso se actualiza la fecha y hora de última sincronización que muestra HU002. |
+| | * Al desvincular (HU002) se detienen la lectura y el envío. |
+| | * **Caso de prueba:** con Health Connect Toolbox se cargan 60 minutos de FC simulada. Al cabo de una hora deben existir 4 ventanas en el servidor y la última sincronización debe tener menos de 15 minutos. Si se desactiva la red durante 30 minutos y luego se reactiva, llegan las ventanas pendientes sin duplicados. |
+| | * El impacto en batería de esta sincronización se valida en HU013. |
+| **Mockups** | |
+| **Autor** | Lady Carolina Duque Delgado |
+
+### Validación INVEST
+
+**Revisor(a):** Fabián Daniel Hernández Prieto (@fhernandez-dev) · **Fecha de revisión:** dd/mm/aaaa · **Resultado:** Pendiente
+
+| Criterio | ¿Cumple? | Justificación | Acción correctiva | Solucionado |
+|---|---|---|---|---|
+| **I** — Independiente | Sí / No | | | Sí / No / N. A. |
+| **N** — Negociable | Sí / No | | | Sí / No / N. A. |
+| **V** — Valiosa | Sí / No | | | Sí / No / N. A. |
+| **E** — Estimable | Sí / No | | | Sí / No / N. A. |
+| **S** — Pequeña | Sí / No | | | Sí / No / N. A. |
+| **T** — Comprobable | Sí / No | | | Sí / No / N. A. |
+
+*Relacionada: RF02*
